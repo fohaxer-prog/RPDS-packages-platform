@@ -1,0 +1,6 @@
+﻿flowchart TD
+    A[Client or Gateway] --> B[Platform Package HTTP or Public Boundary]
+    B --> C[Application Service Layer]
+    C --> D[Repository Layer]
+    D --> E[(PostgreSQL)]
+    C --> F[Contracts Response]
