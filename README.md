@@ -15,3 +15,7 @@ packages/platform contains shared cross-cutting utilities such as config, securi
 ```powershell
 go test ./packages/platform/...
 ```
+
+## Migration Parity Reference
+
+Shared migration status and legacy parity checklist live in `../../docs/LEGACY_PARITY_MATRIX.md`.
